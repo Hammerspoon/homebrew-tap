@@ -1,7 +1,7 @@
 cask "hammerspoon2" do
   # Hammerspoon2's scripts/release/release.sh bumps version and sha256 when it publishes a release.
-  version "1.0.0-beta.9"
-  sha256 "593055f7fd041869702657dae3545c96b03be86828dd8dcdfd2fba8b38f3169c"
+  version "1.0.0-beta.10"
+  sha256 "779a627e3a6845dc60277ed4c1db6b04ab36ee1d6bb43066dbb15ee7530e192f"
 
   url "https://github.com/Hammerspoon/Hammerspoon2/releases/download/#{version}/Hammerspoon-2-#{version}.zip"
   name "Hammerspoon 2"
